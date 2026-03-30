@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get Help | Safe Haven</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <button class="exit-btn" id="exitBtn" onclick="quickExit()">✕ Quick Exit</button>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <span class="brand-icon">🕊️</span>
+        <span class="brand-name">Safe Haven</span>
+        <span class="brand-tag" data-en="April 2026" data-fr="Avril 2026">April 2026</span>
+      </div>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" data-en="Home" data-fr="Accueil">Home</a></li>
+        <li><a href="help.html" class="active" data-en="Get Help" data-fr="Obtenir de l'aide">Get Help</a></li>
+        <li><a href="support.html" data-en="Community" data-fr="Communauté">Community</a></li>
+        <li><a href="admin.html" data-en="Partners" data-fr="Partenaires">Partners</a></li>
+        <li><a href="help.html" class="nav-cta" data-en="I Need Help Now" data-fr="J'ai besoin d'aide">I Need Help Now</a></li>
+      </ul>
+      <div class="lang-toggle">
+        <button onclick="setLang('en')" id="btnEn" class="lang-btn active">EN</button>
+        <button onclick="setLang('fr')" id="btnFr" class="lang-btn">FR</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO FOR HELP PAGE -->
+  <section class="help-hero">
+    <div class="container">
+      <div class="help-hero-content">
+        <div class="help-badge" data-en="You reached out. That took courage." data-fr="Vous avez tendu la main. Cela a demandé du courage.">You reached out. That took courage.</div>
+        <h1 data-en="We're Here With You." data-fr="Nous sommes là avec vous.">We're Here With You.</h1>
+        <p data-en="This page is just for you. Take your time. Read slowly. You are safe here. No one will know you visited this page." data-fr="Cette page est juste pour vous. Prenez votre temps. Vous êtes en sécurité ici.">This page is just for you. Take your time. Read slowly. You are safe here. No one will know you visited this page.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMMEDIATE STEPS -->
+  <section class="steps-section container">
+    <div class="section-label" data-en="If You're In Danger Right Now" data-fr="Si vous êtes en danger maintenant">If You're In Danger Right Now</div>
+    <h2 data-en="Step-by-Step Safety Guide" data-fr="Guide de sécurité étape par étape">Step-by-Step Safety Guide</h2>
+    <div class="steps-grid">
+      <div class="step-card step-urgent">
+        <div class="step-num">1</div>
+        <h3 data-en="Get to a Safe Place" data-fr="Aller dans un endroit sûr">Get to a Safe Place</h3>
+        <p data-en="If you can, move to a room with a lock, a public place, a neighbor's home, or anywhere you feel physically safe. Your safety comes first." data-fr="Si possible, allez dans une pièce avec une serrure, un lieu public ou chez un voisin. Votre sécurité passe en premier.">If you can, move to a room with a lock, a public place, a neighbor's home, or anywhere you feel physically safe. Your safety comes first.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <h3 data-en="Call Someone You Trust" data-fr="Appeler quelqu'un en qui vous avez confiance">Call Someone You Trust</h3>
+        <p data-en="A close friend, a family member, a teacher, or a neighbor. You do not have to explain everything. Just say 'I need help, please come' or 'I don't feel safe.'" data-fr="Un ami proche, un membre de la famille, un enseignant. Vous n'avez pas à tout expliquer. Dites juste 'J'ai besoin d'aide.'">A close friend, a family member, a teacher, or a neighbor. You do not have to explain everything. Just say "I need help, please come" or "I don't feel safe."</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <h3 data-en="Contact Emergency Services" data-fr="Contacter les services d'urgence">Contact Emergency Services</h3>
+        <p data-en="Call police (117) or a helpline (1515 in Cameroon). If you cannot call out loud, text or use a safe messaging app." data-fr="Appelez la police (117) ou une ligne d'assistance (1515 au Cameroun). Si vous ne pouvez pas appeler à voix haute, envoyez un message.">Call police (117) or a helpline (1515 in Cameroon). If you cannot call out loud, text or use a safe messaging app.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">4</div>
+        <h3 data-en="Preserve Evidence (If Safe)" data-fr="Conserver les preuves (si possible)">Preserve Evidence (If Safe)</h3>
+        <p data-en="Do not shower, change clothes, or clean up before going to a medical facility, if possible. A doctor can collect evidence safely and treat any injuries." data-fr="Si possible, ne vous douchez pas, ne changez pas de vêtements avant d'aller dans un établissement médical.">Do not shower, change clothes, or clean up before going to a medical facility, if possible. A doctor can collect evidence safely and treat any injuries.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">5</div>
+        <h3 data-en="Seek Medical Care" data-fr="Rechercher des soins médicaux">Seek Medical Care</h3>
+        <p data-en="Visit a hospital or health center, even if you feel okay. A doctor can check for injuries and provide medication to prevent infections or pregnancy." data-fr="Visitez un hôpital ou un centre de santé, même si vous vous sentez bien. Un médecin peut vérifier les blessures.">Visit a hospital or health center, even if you feel okay. A doctor can check for injuries and provide medication to prevent infections or pregnancy.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">6</div>
+        <h3 data-en="You Don't Have to Decide Everything Now" data-fr="Vous n'avez pas à tout décider maintenant">You Don't Have to Decide Everything Now</h3>
+        <p data-en="Reporting to police, telling family, next steps — you have time. Focus on your immediate safety and wellbeing. The decisions can come later, with support." data-fr="Signaler à la police, informer la famille — vous avez le temps. Concentrez-vous sur votre sécurité immédiate.">Reporting to police, telling family, next steps — you have time. Focus on your immediate safety and wellbeing. The decisions can come later, with support.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COUNSELLOR CHAT -->
+  <section class="chat-section container">
+    <div class="section-label" data-en="Anonymous Support" data-fr="Soutien anonyme">Anonymous Support</div>
+    <h2 data-en="Talk to a Counsellor" data-fr="Parler à un conseiller">Talk to a Counsellor</h2>
+    <p class="chat-intro" data-en="This is a safe, anonymous chat. No names, no data saved. Just a calm space to be heard." data-fr="Il s'agit d'un chat sûr et anonyme. Pas de noms, pas de données enregistrées. Juste un espace calme pour être entendu.">This is a safe, anonymous chat. No names, no data saved. Just a calm space to be heard.</p>
+
+    <div class="chat-wrapper">
+      <div class="chat-header">
+        <div class="counsellor-avatar">🧡</div>
+        <div>
+          <div class="counsellor-name" data-en="Safe Haven Counsellor" data-fr="Conseiller Safe Haven">Safe Haven Counsellor</div>
+          <div class="counsellor-status" data-en="● Online · Anonymous · Confidential" data-fr="● En ligne · Anonyme · Confidentiel">● Online · Anonymous · Confidential</div>
+        </div>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="chat-msg counsellor-msg">
+          <span data-en="Hello. I'm glad you're here. This is a safe space — there's no judgment, no pressure. You can share as much or as little as you want. How are you feeling right now?" data-fr="Bonjour. Je suis content(e) que vous soyez là. C'est un espace sûr. Vous pouvez partager autant ou aussi peu que vous le souhaitez. Comment vous sentez-vous en ce moment?">Hello. I'm glad you're here. This is a safe space — there's no judgment, no pressure. You can share as much or as little as you want. How are you feeling right now?</span>
+        </div>
+      </div>
+      <div class="chat-quick-replies" id="quickReplies">
+        <button class="quick-reply" onclick="sendQuickReply(this)" data-en="I'm scared" data-fr="J'ai peur">I'm scared</button>
+        <button class="quick-reply" onclick="sendQuickReply(this)" data-en="I don't know what to do" data-fr="Je ne sais pas quoi faire">I don't know what to do</button>
+        <button class="quick-reply" onclick="sendQuickReply(this)" data-en="Something happened to me" data-fr="Quelque chose m'est arrivé">Something happened to me</button>
+        <button class="quick-reply" onclick="sendQuickReply(this)" data-en="I need to talk" data-fr="J'ai besoin de parler">I need to talk</button>
+        <button class="quick-reply" onclick="sendQuickReply(this)" data-en="I'm not sure if it was abuse" data-fr="Je ne suis pas sûr(e) si c'était un abus">I'm not sure if it was abuse</button>
+        <button class="quick-reply" onclick="sendQuickReply(this)" data-en="I'm worried about someone else" data-fr="Je m'inquiète pour quelqu'un d'autre">I'm worried about someone else</button>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="chatInput" placeholder="Type here... it's just for you" data-placeholder-en="Type here... it's just for you" data-placeholder-fr="Écrivez ici... c'est juste pour vous" />
+        <button class="chat-send" onclick="sendChatMessage()" data-en="Send" data-fr="Envoyer">Send</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANONYMOUS CONTACT FORM -->
+  <section class="contact-form-section container">
+    <div class="section-label" data-en="Reach Out Privately" data-fr="Contactez en privé">Reach Out Privately</div>
+    <h2 data-en="Send an Anonymous Message" data-fr="Envoyer un message anonyme">Send an Anonymous Message</h2>
+    <p data-en="No personal information required. Your message will be seen by our support team." data-fr="Aucune information personnelle requise. Votre message sera vu par notre équipe de soutien.">No personal information required. Your message will be seen by our support team.</p>
+    <div class="form-card">
+      <div id="contactSuccess" class="form-success" style="display:none;">
+        <span data-en="💛 Your message has been received. A member of our support team will respond within 24 hours. You are not alone." data-fr="💛 Votre message a été reçu. Un membre de notre équipe de soutien répondra dans les 24 heures. Vous n'êtes pas seul(e).">💛 Your message has been received. A member of our support team will respond within 24 hours. You are not alone.</span>
+      </div>
+      <div id="contactFormFields">
+        <div class="form-group">
+          <label data-en="How are you feeling? (Optional)" data-fr="Comment vous sentez-vous? (Facultatif)">How are you feeling? (Optional)</label>
+          <div class="feeling-pills" id="feelingPills">
+            <button class="feeling-pill" onclick="selectFeeling(this)" data-en="Scared" data-fr="Effrayé(e)">Scared</button>
+            <button class="feeling-pill" onclick="selectFeeling(this)" data-en="Confused" data-fr="Confus(e)">Confused</button>
+            <button class="feeling-pill" onclick="selectFeeling(this)" data-en="Angry" data-fr="En colère">Angry</button>
+            <button class="feeling-pill" onclick="selectFeeling(this)" data-en="Sad" data-fr="Triste">Sad</button>
+            <button class="feeling-pill" onclick="selectFeeling(this)" data-en="Numb" data-fr="Engourdi(e)">Numb</button>
+            <button class="feeling-pill" onclick="selectFeeling(this)" data-en="Hopeful" data-fr="Plein(e) d'espoir">Hopeful</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label data-en="What would you like us to know?" data-fr="Qu'aimeriez-vous que nous sachions?">What would you like us to know?</label>
+          <textarea id="contactMessage" rows="5" placeholder="Share as much or as little as you want. There's no wrong way to reach out." data-placeholder-en="Share as much or as little as you want. There's no wrong way to reach out." data-placeholder-fr="Partagez autant ou aussi peu que vous le souhaitez. Il n'y a pas de mauvaise façon de tendre la main."></textarea>
+        </div>
+        <div class="form-group">
+          <label data-en="How should we respond? (Optional)" data-fr="Comment devrions-nous répondre? (Facultatif)">How should we respond? (Optional)</label>
+          <input type="email" id="contactEmail" placeholder="Anonymous email, if you want a response (optional)" data-placeholder-en="Anonymous email, if you want a response (optional)" data-placeholder-fr="Email anonyme, si vous souhaitez une réponse (facultatif)" />
+        </div>
+        <button class="btn btn-primary" onclick="submitContact()" data-en="Send Anonymously 💛" data-fr="Envoyer anonymement 💛">Send Anonymously 💛</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner container">
+      <div class="footer-brand">
+        <span class="brand-icon">🕊️</span>
+        <span class="brand-name">Safe Haven</span>
+        <p data-en="A confidential, supportive space for everyone affected by sexual violence." data-fr="Un espace confidentiel et solidaire pour tous.">A confidential, supportive space for everyone affected by sexual violence.</p>
+      </div>
+      <div class="footer-links">
+        <h4 data-en="Pages" data-fr="Pages">Pages</h4>
+        <ul>
+          <li><a href="index.html" data-en="Home & Awareness" data-fr="Accueil">Home & Awareness</a></li>
+          <li><a href="help.html" data-en="Get Help" data-fr="Obtenir de l'aide">Get Help</a></li>
+          <li><a href="support.html" data-en="Community Support" data-fr="Soutien communautaire">Community Support</a></li>
+          <li><a href="admin.html" data-en="Partners" data-fr="Partenaires">Partners</a></li>
+        </ul>
+      </div>
+      <div class="footer-note">
+        <h4 data-en="Your Privacy" data-fr="Votre confidentialité">Your Privacy</h4>
+        <p data-en="This site does not collect personal data. All submissions are anonymous." data-fr="Ce site ne collecte pas de données personnelles. Toutes les soumissions sont anonymes.">This site does not collect personal data. All submissions are anonymous.</p>
+        <button class="btn-exit-footer" onclick="quickExit()">✕ Quick Exit</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Safe Haven Initiative</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

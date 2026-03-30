@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Community Support | Safe Haven</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <button class="exit-btn" id="exitBtn" onclick="quickExit()">✕ Quick Exit</button>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <span class="brand-icon">🕊️</span>
+        <span class="brand-name">Safe Haven</span>
+        <span class="brand-tag" data-en="April 2026" data-fr="Avril 2026">April 2026</span>
+      </div>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" data-en="Home" data-fr="Accueil">Home</a></li>
+        <li><a href="help.html" data-en="Get Help" data-fr="Obtenir de l'aide">Get Help</a></li>
+        <li><a href="support.html" class="active" data-en="Community" data-fr="Communauté">Community</a></li>
+        <li><a href="admin.html" data-en="Partners" data-fr="Partenaires">Partners</a></li>
+        <li><a href="help.html" class="nav-cta" data-en="I Need Help Now" data-fr="J'ai besoin d'aide">I Need Help Now</a></li>
+      </ul>
+      <div class="lang-toggle">
+        <button onclick="setLang('en')" id="btnEn" class="lang-btn active">EN</button>
+        <button onclick="setLang('fr')" id="btnFr" class="lang-btn">FR</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header-soft">
+    <div class="container">
+      <div class="ph-content">
+        <div class="section-label" data-en="You Belong Here" data-fr="Vous appartenez ici">You Belong Here</div>
+        <h1 data-en="Community of Healing" data-fr="Communauté de guérison">Community of Healing</h1>
+        <p data-en="A safe, anonymous space to share, read, and feel less alone. No names required. No judgment. Just people lifting each other." data-fr="Un espace sûr et anonyme pour partager, lire et se sentir moins seul. Pas de noms. Pas de jugement.">A safe, anonymous space to share, read, and feel less alone. No names required. No judgment. Just people lifting each other.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANONYMOUS STORIES / MESSAGE BOARD -->
+  <section class="community-section container">
+    <div class="community-header">
+      <div>
+        <div class="section-label" data-en="Voices of Courage" data-fr="Voix du courage">Voices of Courage</div>
+        <h2 data-en="Community Messages" data-fr="Messages de la communauté">Community Messages</h2>
+      </div>
+      <button class="btn btn-soft" onclick="showShareForm()" data-en="+ Share Your Voice" data-fr="+ Partager votre voix">+ Share Your Voice</button>
+    </div>
+
+    <!-- SHARE STORY FORM (hidden by default) -->
+    <div class="share-form-card" id="shareFormCard" style="display:none;">
+      <h3 data-en="Share Your Voice (Anonymous)" data-fr="Partagez votre voix (Anonyme)">Share Your Voice (Anonymous)</h3>
+      <p data-en="Your message will appear with only an anonymous name. No personal data is stored." data-fr="Votre message apparaîtra uniquement avec un nom anonyme. Aucune donnée personnelle n'est stockée.">Your message will appear with only an anonymous name. No personal data is stored.</p>
+      <div class="form-group">
+        <label data-en="Choose a display name (or leave for 'Anonymous')" data-fr="Choisissez un nom d'affichage (ou laissez pour 'Anonyme')">Choose a display name (or leave for "Anonymous")</label>
+        <input type="text" id="storyName" placeholder="Survivor, Warrior, Hope, or leave blank..." maxlength="30" />
+      </div>
+      <div class="form-group">
+        <label data-en="Your message" data-fr="Votre message">Your message</label>
+        <textarea id="storyText" rows="4" placeholder="Share what's on your heart... a feeling, a lesson learned, a word of hope for others." maxlength="500"></textarea>
+        <div class="char-count"><span id="charCount">0</span>/500</div>
+      </div>
+      <div class="form-group">
+        <label data-en="Category" data-fr="Catégorie">Category</label>
+        <div class="story-cats">
+          <button class="cat-pill active" data-cat="hope" onclick="selectCat(this)">💛 Hope</button>
+          <button class="cat-pill" data-cat="story" onclick="selectCat(this)">🗣️ My Story</button>
+          <button class="cat-pill" data-cat="advice" onclick="selectCat(this)">🤝 Advice</button>
+          <button class="cat-pill" data-cat="healing" onclick="selectCat(this)">🌱 Healing</button>
+        </div>
+      </div>
+      <div class="share-form-actions">
+        <button class="btn btn-primary" onclick="submitStory()" data-en="Post Anonymously 🕊️" data-fr="Publier anonymement 🕊️">Post Anonymously 🕊️</button>
+        <button class="btn btn-soft" onclick="hideShareForm()" data-en="Cancel" data-fr="Annuler">Cancel</button>
+      </div>
+    </div>
+
+    <!-- MESSAGES BOARD -->
+    <div class="messages-board" id="messagesBoard">
+      <!-- Populated by JS -->
+    </div>
+  </section>
+
+  <!-- AFFIRMATIONS SECTION -->
+  <section class="affirmations-section">
+    <div class="container">
+      <div class="section-label" data-en="Words of Light" data-fr="Mots de lumière">Words of Light</div>
+      <h2 data-en="Daily Affirmations" data-fr="Affirmations quotidiennes">Daily Affirmations</h2>
+      <div class="affirmations-carousel" id="affirmationsCarousel">
+        <!-- JS renders these -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PEER RESOURCES -->
+  <section class="peer-resources container">
+    <div class="section-label" data-en="You Are Not Alone" data-fr="Vous n'êtes pas seul(e)">You Are Not Alone</div>
+    <h2 data-en="How to Support Each Other" data-fr="Comment se soutenir mutuellement">How to Support Each Other</h2>
+    <div class="peer-grid">
+      <div class="peer-card">
+        <div class="peer-icon">👂</div>
+        <h3 data-en="Listen Without Judgment" data-fr="Écouter sans jugement">Listen Without Judgment</h3>
+        <p data-en="If a friend discloses abuse, your most powerful response is simply: 'I believe you. I'm here. What do you need?'" data-fr="Si un ami divulgue un abus, votre réponse la plus puissante est simplement: 'Je te crois. Je suis là. De quoi as-tu besoin?'">If a friend discloses abuse, your most powerful response is simply: "I believe you. I'm here. What do you need?"</p>
+      </div>
+      <div class="peer-card">
+        <div class="peer-icon">🚫</div>
+        <h3 data-en="Don't Pressure or Push" data-fr="Ne pas pousser ou forcer">Don't Pressure or Push</h3>
+        <p data-en="Let survivors move at their own pace. Recovery looks different for everyone. Your role is to be present, not to fix things." data-fr="Laissez les survivants avancer à leur propre rythme. La récupération est différente pour chacun.">Let survivors move at their own pace. Recovery looks different for everyone. Your role is to be present, not to fix things.</p>
+      </div>
+      <div class="peer-card">
+        <div class="peer-icon">📲</div>
+        <h3 data-en="Share This Page" data-fr="Partager cette page">Share This Page</h3>
+        <p data-en="You might know someone who needs this community. Sharing Safe Haven could change — or even save — a life." data-fr="Vous connaissez peut-être quelqu'un qui a besoin de cette communauté. Partager Safe Haven pourrait sauver une vie.">You might know someone who needs this community. Sharing Safe Haven could change — or even save — a life.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner container">
+      <div class="footer-brand">
+        <span class="brand-icon">🕊️</span>
+        <span class="brand-name">Safe Haven</span>
+        <p data-en="A confidential, supportive space for everyone affected by sexual violence." data-fr="Un espace confidentiel et solidaire.">A confidential, supportive space for everyone affected by sexual violence.</p>
+      </div>
+      <div class="footer-links">
+        <h4 data-en="Pages" data-fr="Pages">Pages</h4>
+        <ul>
+          <li><a href="index.html">Home & Awareness</a></li>
+          <li><a href="help.html">Get Help</a></li>
+          <li><a href="support.html">Community Support</a></li>
+          <li><a href="admin.html">Partners</a></li>
+        </ul>
+      </div>
+      <div class="footer-note">
+        <h4 data-en="Your Privacy" data-fr="Votre confidentialité">Your Privacy</h4>
+        <p data-en="This site does not collect personal data. All submissions are anonymous." data-fr="Ce site ne collecte pas de données personnelles.">This site does not collect personal data. All submissions are anonymous.</p>
+        <button class="btn-exit-footer" onclick="quickExit()">✕ Quick Exit</button>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Safe Haven Initiative</p></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

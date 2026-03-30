@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Partners & Admin | Safe Haven</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <button class="exit-btn" id="exitBtn" onclick="quickExit()">✕ Quick Exit</button>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <span class="brand-icon">🕊️</span>
+        <span class="brand-name">Safe Haven</span>
+        <span class="brand-tag" data-en="April 2026" data-fr="Avril 2026">April 2026</span>
+      </div>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" data-en="Home" data-fr="Accueil">Home</a></li>
+        <li><a href="help.html" data-en="Get Help" data-fr="Obtenir de l'aide">Get Help</a></li>
+        <li><a href="support.html" data-en="Community" data-fr="Communauté">Community</a></li>
+        <li><a href="admin.html" class="active" data-en="Partners" data-fr="Partenaires">Partners</a></li>
+        <li><a href="help.html" class="nav-cta" data-en="I Need Help Now" data-fr="J'ai besoin d'aide">I Need Help Now</a></li>
+      </ul>
+      <div class="lang-toggle">
+        <button onclick="setLang('en')" id="btnEn" class="lang-btn active">EN</button>
+        <button onclick="setLang('fr')" id="btnFr" class="lang-btn">FR</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header-soft page-header-blue">
+    <div class="container">
+      <div class="ph-content">
+        <div class="section-label" data-en="Join the Mission" data-fr="Rejoindre la mission">Join the Mission</div>
+        <h1 data-en="Partners & Volunteers" data-fr="Partenaires et bénévoles">Partners & Volunteers</h1>
+        <p data-en="Safe Haven is powered by compassionate individuals and organizations. Together we build a network of protection, healing, and change." data-fr="Safe Haven est alimenté par des individus et organisations compassionnels. Ensemble, nous construisons un réseau de protection et de guérison.">Safe Haven is powered by compassionate individuals and organizations. Together we build a network of protection, healing, and change.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION SECTION -->
+  <section class="mission-section container">
+    <div class="section-label" data-en="Who We Are" data-fr="Qui nous sommes">Who We Are</div>
+    <h2 data-en="Our Mission & Goals" data-fr="Notre mission et nos objectifs">Our Mission & Goals</h2>
+    <div class="mission-grid">
+      <div class="mission-card">
+        <div class="mc-icon">🎯</div>
+        <h3 data-en="Our Mission" data-fr="Notre mission">Our Mission</h3>
+        <p data-en="Safe Haven exists to create a world where survivors of sexual violence are believed, supported, and empowered — and where communities are equipped to prevent abuse before it happens." data-fr="Safe Haven existe pour créer un monde où les survivants de violence sexuelle sont crus, soutenus et habilités.">Safe Haven exists to create a world where survivors of sexual violence are believed, supported, and empowered — and where communities are equipped to prevent abuse before it happens.</p>
+      </div>
+      <div class="mission-card">
+        <div class="mc-icon">📍</div>
+        <h3 data-en="Focus Areas" data-fr="Domaines d'action">Focus Areas</h3>
+        <ul class="mission-list">
+          <li data-en="Survivor support and counselling" data-fr="Soutien et conseil aux survivants">Survivor support and counselling</li>
+          <li data-en="Community awareness and education" data-fr="Sensibilisation et éducation communautaire">Community awareness and education</li>
+          <li data-en="School and youth programs" data-fr="Programmes scolaires et jeunesse">School and youth programs</li>
+          <li data-en="Parental guidance workshops" data-fr="Ateliers d'orientation parentale">Parental guidance workshops</li>
+          <li data-en="Policy advocacy and reporting" data-fr="Plaidoyer politique et signalement">Policy advocacy and reporting</li>
+        </ul>
+      </div>
+      <div class="mission-card">
+        <div class="mc-icon">🌱</div>
+        <h3 data-en="Our Goals for 2026" data-fr="Nos objectifs pour 2026">Our Goals for 2026</h3>
+        <ul class="mission-list">
+          <li data-en="Reach 10,000 people with awareness education" data-fr="Atteindre 10 000 personnes avec l'éducation à la sensibilisation">Reach 10,000 people with awareness education</li>
+          <li data-en="Train 200 community counsellors" data-fr="Former 200 conseillers communautaires">Train 200 community counsellors</li>
+          <li data-en="Partner with 15 schools in the region" data-fr="Partenariat avec 15 écoles de la région">Partner with 15 schools in the region</li>
+          <li data-en="Establish 5 safe reporting centers" data-fr="Établir 5 centres de signalement sûrs">Establish 5 safe reporting centers</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMS SECTION -->
+  <section class="forms-section container">
+    <div class="forms-tabs">
+      <button class="tab-btn active" data-tab="volunteer" onclick="switchFormTab('volunteer', this)" data-en="Join as Volunteer" data-fr="Rejoindre comme bénévole">Join as Volunteer</button>
+      <button class="tab-btn" data-tab="partner" onclick="switchFormTab('partner', this)" data-en="Partner / Donate" data-fr="Partenaire / Don">Partner / Donate</button>
+    </div>
+
+    <!-- VOLUNTEER FORM -->
+    <div class="form-tab-content active" id="tab-volunteer">
+      <div class="form-card">
+        <h3 data-en="Join Our Team 🕊️" data-fr="Rejoindre notre équipe 🕊️">Join Our Team 🕊️</h3>
+        <p data-en="We welcome counsellors, educators, social workers, content creators, and anyone with a heart to serve." data-fr="Nous accueillons des conseillers, éducateurs, travailleurs sociaux et toute personne souhaitant servir.">We welcome counsellors, educators, social workers, content creators, and anyone with a heart to serve.</p>
+        <div id="volunteerSuccess" class="form-success" style="display:none;">
+          <span data-en="💛 Thank you for stepping up! Our team will reach out within 48 hours. Welcome to Safe Haven." data-fr="💛 Merci de vous être engagé! Notre équipe vous contactera dans les 48 heures. Bienvenue à Safe Haven.">💛 Thank you for stepping up! Our team will reach out within 48 hours. Welcome to Safe Haven.</span>
+        </div>
+        <div id="volunteerFormFields">
+          <div class="form-row">
+            <div class="form-group">
+              <label data-en="Full Name *" data-fr="Nom complet *">Full Name *</label>
+              <input type="text" id="volName" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label data-en="Email *" data-fr="Email *">Email *</label>
+              <input type="email" id="volEmail" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label data-en="Phone Number" data-fr="Numéro de téléphone">Phone Number</label>
+              <input type="tel" id="volPhone" placeholder="+237 6XX XXX XXX" />
+            </div>
+            <div class="form-group">
+              <label data-en="Location / City" data-fr="Lieu / Ville">Location / City</label>
+              <input type="text" id="volLocation" placeholder="e.g. Bamenda, Cameroon" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label data-en="Area of Interest *" data-fr="Domaine d'intérêt *">Area of Interest *</label>
+            <div class="checkbox-group">
+              <label class="check-item"><input type="checkbox" value="counselling" /> <span data-en="Counselling & Support" data-fr="Conseil et soutien">Counselling & Support</span></label>
+              <label class="check-item"><input type="checkbox" value="education" /> <span data-en="Community Education" data-fr="Éducation communautaire">Community Education</span></label>
+              <label class="check-item"><input type="checkbox" value="content" /> <span data-en="Content & Media" data-fr="Contenu et médias">Content & Media</span></label>
+              <label class="check-item"><input type="checkbox" value="fieldwork" /> <span data-en="Field Work / Outreach" data-fr="Travail de terrain">Field Work / Outreach</span></label>
+              <label class="check-item"><input type="checkbox" value="admin" /> <span data-en="Administration" data-fr="Administration">Administration</span></label>
+              <label class="check-item"><input type="checkbox" value="legal" /> <span data-en="Legal / Policy" data-fr="Juridique / Politique">Legal / Policy</span></label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label data-en="Tell us about yourself" data-fr="Parlez-nous de vous">Tell us about yourself</label>
+            <textarea id="volBio" rows="3" placeholder="Your background, experience, and why you want to join Safe Haven..."></textarea>
+          </div>
+          <button class="btn btn-primary" onclick="submitVolunteer()" data-en="Submit Application 🕊️" data-fr="Soumettre la candidature 🕊️">Submit Application 🕊️</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PARTNER / DONATE FORM -->
+    <div class="form-tab-content" id="tab-partner">
+      <div class="form-card">
+        <h3 data-en="Partner With Us 🤝" data-fr="Partenariat avec nous 🤝">Partner With Us 🤝</h3>
+        <p data-en="Whether you're an NGO, business, school, or individual donor — your support makes this work possible." data-fr="Que vous soyez une ONG, une entreprise, une école ou un donateur individuel — votre soutien rend ce travail possible.">Whether you're an NGO, business, school, or individual donor — your support makes this work possible.</p>
+        <div id="partnerSuccess" class="form-success" style="display:none;">
+          <span data-en="💛 Thank you for your interest in partnering with Safe Haven! We will contact you within 3 business days." data-fr="💛 Merci de votre intérêt pour un partenariat avec Safe Haven! Nous vous contacterons dans les 3 jours ouvrables.">💛 Thank you for your interest in partnering with Safe Haven! We will contact you within 3 business days.</span>
+        </div>
+        <div id="partnerFormFields">
+          <div class="form-row">
+            <div class="form-group">
+              <label data-en="Organization / Name *" data-fr="Organisation / Nom *">Organization / Name *</label>
+              <input type="text" id="partName" placeholder="Organization or your full name" required />
+            </div>
+            <div class="form-group">
+              <label data-en="Type of Partner" data-fr="Type de partenaire">Type of Partner</label>
+              <select id="partType">
+                <option value="" data-en="Select type..." data-fr="Sélectionner le type...">Select type...</option>
+                <option value="ngo" data-en="NGO / Non-profit" data-fr="ONG / Organisme sans but lucratif">NGO / Non-profit</option>
+                <option value="school" data-en="School / University" data-fr="École / Université">School / University</option>
+                <option value="business" data-en="Business / Company" data-fr="Entreprise">Business / Company</option>
+                <option value="government" data-en="Government Agency" data-fr="Agence gouvernementale">Government Agency</option>
+                <option value="individual" data-en="Individual Donor" data-fr="Donateur individuel">Individual Donor</option>
+                <option value="media" data-en="Media / Press" data-fr="Médias / Presse">Media / Press</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label data-en="Email *" data-fr="Email *">Email *</label>
+              <input type="email" id="partEmail" placeholder="contact@organization.org" required />
+            </div>
+            <div class="form-group">
+              <label data-en="Phone / Website" data-fr="Téléphone / Site web">Phone / Website</label>
+              <input type="text" id="partContact" placeholder="+237 or www.yoursite.com" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label data-en="How would you like to help?" data-fr="Comment aimeriez-vous aider?">How would you like to help?</label>
+            <div class="checkbox-group">
+              <label class="check-item"><input type="checkbox" value="funding" /> <span data-en="Financial Funding / Donation" data-fr="Financement / Don">Financial Funding / Donation</span></label>
+              <label class="check-item"><input type="checkbox" value="training" /> <span data-en="Training & Capacity Building" data-fr="Formation et renforcement des capacités">Training & Capacity Building</span></label>
+              <label class="check-item"><input type="checkbox" value="referral" /> <span data-en="Survivor Referrals" data-fr="Références de survivants">Survivor Referrals</span></label>
+              <label class="check-item"><input type="checkbox" value="awareness" /> <span data-en="Awareness Campaigns" data-fr="Campagnes de sensibilisation">Awareness Campaigns</span></label>
+              <label class="check-item"><input type="checkbox" value="resources" /> <span data-en="Resources / In-Kind Support" data-fr="Ressources / Soutien en nature">Resources / In-Kind Support</span></label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label data-en="Message / Proposal" data-fr="Message / Proposition">Message / Proposal</label>
+            <textarea id="partMessage" rows="4" placeholder="Tell us about your organization and how you'd like to collaborate..."></textarea>
+          </div>
+          <button class="btn btn-primary" onclick="submitPartner()" data-en="Send Partnership Request 🤝" data-fr="Envoyer une demande de partenariat 🤝">Send Partnership Request 🤝</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT INFO -->
+  <section class="contact-info-section container">
+    <div class="section-label" data-en="Reach the Team" data-fr="Contacter l'équipe">Reach the Team</div>
+    <h2 data-en="Contact Safe Haven" data-fr="Contacter Safe Haven">Contact Safe Haven</h2>
+    <div class="contact-info-grid">
+      <div class="ci-card">
+        <span class="ci-icon">📍</span>
+        <h4 data-en="Location" data-fr="Emplacement">Location</h4>
+        <p>Bamenda, North West Region<br/>Cameroon</p>
+      </div>
+      <div class="ci-card">
+        <span class="ci-icon">✉️</span>
+        <h4 data-en="Email" data-fr="Email">Email</h4>
+        <p>info@safehaven2026.org<br/>partnerships@safehaven2026.org</p>
+      </div>
+      <div class="ci-card">
+        <span class="ci-icon">📞</span>
+        <h4 data-en="Phone" data-fr="Téléphone">Phone</h4>
+        <p>+237 6XX XXX XXX<br/><span data-en="Mon–Fri · 8AM–5PM" data-fr="Lun–Ven · 8h–17h">Mon–Fri · 8AM–5PM</span></p>
+      </div>
+      <div class="ci-card">
+        <span class="ci-icon">🆘</span>
+        <h4 data-en="For Survivors (24/7)" data-fr="Pour les survivants (24h/24)">For Survivors (24/7)</h4>
+        <p><a href="help.html" style="color:var(--teal); font-weight:600;" data-en="Visit Get Help Page" data-fr="Visiter la page d'aide">Visit Get Help Page</a><br/>
+        <span data-en="or call the National Hotline: 1515" data-fr="ou appeler la ligne nationale: 1515">or call the National Hotline: 1515</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner container">
+      <div class="footer-brand">
+        <span class="brand-icon">🕊️</span>
+        <span class="brand-name">Safe Haven</span>
+        <p data-en="A confidential, supportive space for everyone affected by sexual violence." data-fr="Un espace confidentiel et solidaire.">A confidential, supportive space for everyone affected by sexual violence.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home & Awareness</a></li>
+          <li><a href="help.html">Get Help</a></li>
+          <li><a href="support.html">Community Support</a></li>
+          <li><a href="admin.html">Partners</a></li>
+        </ul>
+      </div>
+      <div class="footer-note">
+        <h4 data-en="Your Privacy" data-fr="Votre confidentialité">Your Privacy</h4>
+        <p data-en="This site does not collect personal data beyond what you voluntarily submit in forms." data-fr="Ce site ne collecte pas de données personnelles au-delà de ce que vous soumettez volontairement.">This site does not collect personal data beyond what you voluntarily submit in forms.</p>
+        <button class="btn-exit-footer" onclick="quickExit()">✕ Quick Exit</button>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Safe Haven Initiative</p></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

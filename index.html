@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Safe Haven | You Are Not Alone</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- EMERGENCY EXIT BUTTON -->
+  <button class="exit-btn" id="exitBtn" title="Quick Exit" onclick="quickExit()">
+    ✕ Quick Exit
+  </button>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <span class="brand-icon">🕊️</span>
+        <span class="brand-name">Safe Haven</span>
+        <span class="brand-tag" data-en="April 2026" data-fr="Avril 2026">April 2026</span>
+      </div>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active" data-en="Home" data-fr="Accueil">Home</a></li>
+        <li><a href="help.html" data-en="Get Help" data-fr="Obtenir de l'aide">Get Help</a></li>
+        <li><a href="support.html" data-en="Community" data-fr="Communauté">Community</a></li>
+        <li><a href="admin.html" data-en="Partners" data-fr="Partenaires">Partners</a></li>
+        <li><a href="help.html" class="nav-cta" data-en="I Need Help Now" data-fr="J'ai besoin d'aide">I Need Help Now</a></li>
+      </ul>
+      <div class="lang-toggle">
+        <button onclick="setLang('en')" id="btnEn" class="lang-btn active">EN</button>
+        <button onclick="setLang('fr')" id="btnFr" class="lang-btn">FR</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- DAILY ENCOURAGEMENT BANNER -->
+  <div class="encourage-bar">
+    <span class="encourage-icon">💛</span>
+    <span class="encourage-text" id="encourageText">Loading message...</span>
+    <button class="encourage-refresh" onclick="newEncouragement()" title="New message">↻</button>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-shapes">
+      <div class="hs hs1"></div>
+      <div class="hs hs2"></div>
+      <div class="hs hs3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow" data-en="Safe Haven · April 2026" data-fr="Safe Haven · Avril 2026">Safe Haven · April 2026</div>
+      <h1 class="hero-title">
+        <span data-en="You Are" data-fr="Vous n'êtes">You Are</span><br/>
+        <em data-en="Not Alone." data-fr="Pas Seul(e).">Not Alone.</em>
+      </h1>
+      <p class="hero-sub" data-en="A safe, confidential space for survivors, families, and communities. Together we can break the silence and build a world of protection and healing." data-fr="Un espace sûr et confidentiel pour les survivants, les familles et les communautés. Ensemble, nous pouvons briser le silence.">
+        A safe, confidential space for survivors, families, and communities. Together we can break the silence and build a world of protection and healing.
+      </p>
+      <div class="hero-actions">
+        <a href="help.html" class="btn btn-primary" data-en="Get Help Now" data-fr="Obtenir de l'aide">Get Help Now</a>
+        <a href="support.html" class="btn btn-soft" data-en="Join the Community" data-fr="Rejoindre la communauté">Join the Community</a>
+      </div>
+    </div>
+    <div class="hero-illustration">
+      <!-- SVG illustration of people supporting each other -->
+      <svg viewBox="0 0 420 340" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- Background circle -->
+        <circle cx="210" cy="170" r="150" fill="#e8f4f0" opacity="0.7"/>
+        <!-- Left person -->
+        <circle cx="130" cy="110" r="28" fill="#a8d5c2"/>
+        <rect x="108" y="140" width="44" height="70" rx="22" fill="#a8d5c2"/>
+        <!-- Right person -->
+        <circle cx="290" cy="110" r="28" fill="#b8c9e8"/>
+        <rect x="268" y="140" width="44" height="70" rx="22" fill="#b8c9e8"/>
+        <!-- Center person -->
+        <circle cx="210" cy="95" r="32" fill="#f4c6a8"/>
+        <rect x="185" y="130" width="50" height="80" rx="25" fill="#f4c6a8"/>
+        <!-- Hands reaching -->
+        <path d="M152 175 Q180 165 185 175" stroke="#a8d5c2" stroke-width="6" stroke-linecap="round" fill="none"/>
+        <path d="M268 175 Q240 165 235 175" stroke="#b8c9e8" stroke-width="6" stroke-linecap="round" fill="none"/>
+        <!-- Hearts floating -->
+        <text x="190" y="60" font-size="18" fill="#e8a4a4" opacity="0.8">♥</text>
+        <text x="230" y="45" font-size="14" fill="#a8d5c2" opacity="0.7">♥</text>
+        <text x="155" y="75" font-size="12" fill="#b8c9e8" opacity="0.7">♥</text>
+        <!-- Ground / safe space -->
+        <ellipse cx="210" cy="230" rx="100" ry="20" fill="#d4ead8" opacity="0.5"/>
+        <!-- Stars of hope -->
+        <text x="80" y="150" font-size="16" fill="#f9d57a" opacity="0.8">✦</text>
+        <text x="320" y="130" font-size="12" fill="#f9d57a" opacity="0.6">✦</text>
+        <text x="340" y="200" font-size="10" fill="#f9d57a" opacity="0.5">✦</text>
+      </svg>
+    </div>
+  </section>
+
+  <!-- WHAT IS SEXUAL ABUSE SECTION -->
+  <section class="awareness-section" id="awareness">
+    <div class="container">
+      <div class="section-label" data-en="Understanding the Issue" data-fr="Comprendre le problème">Understanding the Issue</div>
+      <h2 data-en="What Is Sexual Abuse?" data-fr="Qu'est-ce que la violence sexuelle?">What Is Sexual Abuse?</h2>
+      <div class="awareness-grid">
+        <div class="awareness-text">
+          <p data-en="Sexual abuse is any unwanted sexual contact, behavior, or attention imposed on a person without their free and clear consent. It can happen to anyone — regardless of age, gender, background, or relationship to the abuser." data-fr="La violence sexuelle est tout contact, comportement ou attention sexuelle non désiré imposé à une personne sans son consentement libre et éclairé.">
+            Sexual abuse is any unwanted sexual contact, behavior, or attention imposed on a person without their free and clear consent. It can happen to anyone — regardless of age, gender, background, or relationship to the abuser.
+          </p>
+          <p data-en="It is never the victim's fault. Abuse is always the responsibility of the person who commits it." data-fr="Ce n'est jamais la faute de la victime. L'abus est toujours la responsabilité de la personne qui le commet.">
+            <strong>It is never the victim's fault.</strong> Abuse is always the responsibility of the person who commits it.
+          </p>
+        </div>
+        <div class="awareness-cards">
+          <div class="aw-card">
+            <div class="aw-icon">🛑</div>
+            <h3 data-en="It Is Serious" data-fr="C'est grave">It Is Serious</h3>
+            <p data-en="Sexual violence affects millions worldwide. It causes deep psychological, emotional, and physical harm that can last a lifetime without support." data-fr="La violence sexuelle affecte des millions de personnes dans le monde et cause des dommages profonds.">Sexual violence affects millions worldwide. It causes deep psychological, emotional, and physical harm that can last a lifetime without support.</p>
+          </div>
+          <div class="aw-card">
+            <div class="aw-icon">🗣️</div>
+            <h3 data-en="Breaking Silence Matters" data-fr="Briser le silence">Breaking Silence Matters</h3>
+            <p data-en="Many survivors stay silent out of fear or shame. Speaking out — even anonymously — is an act of enormous courage and the first step to healing." data-fr="Beaucoup de survivants restent silencieux par peur ou honte. Parler est un acte de courage énorme.">Many survivors stay silent out of fear or shame. Speaking out — even anonymously — is an act of enormous courage and the first step to healing.</p>
+          </div>
+          <div class="aw-card">
+            <div class="aw-icon">🌍</div>
+            <h3 data-en="It Affects Our Communities" data-fr="Cela affecte nos communautés">It Affects Our Communities</h3>
+            <p data-en="Sexual abuse doesn't only hurt individuals — it fractures families, silences communities, and harms the social fabric we all depend on." data-fr="La violence sexuelle ne blesse pas seulement les individus — elle fracture les familles et les communautés.">Sexual abuse doesn't only hurt individuals — it fractures families, silences communities, and harms the social fabric we all depend on.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREVENTION SECTION -->
+  <section class="prevention-section" id="prevention">
+    <div class="container">
+      <div class="section-label" data-en="Staying Safe" data-fr="Rester en sécurité">Staying Safe</div>
+      <h2 data-en="Prevention Tips" data-fr="Conseils de prévention">Prevention Tips</h2>
+      <div class="prevention-tabs">
+        <button class="tab-btn active" data-tab="teens" data-en="For Teens" data-fr="Pour les ados">For Teens</button>
+        <button class="tab-btn" data-tab="adults" data-en="For Adults" data-fr="Pour les adultes">For Adults</button>
+        <button class="tab-btn" data-tab="community" data-en="For Communities" data-fr="Pour les communautés">For Communities</button>
+      </div>
+      <div class="tab-content active" id="tab-teens">
+        <div class="tip-list">
+          <div class="tip-item"><span class="tip-num">01</span><div><strong data-en="Your body belongs to you." data-fr="Votre corps vous appartient.">Your body belongs to you.</strong> <span data-en="No one has the right to touch you in a way that makes you uncomfortable." data-fr="Personne n'a le droit de vous toucher d'une manière qui vous met mal à l'aise.">No one has the right to touch you in a way that makes you uncomfortable.</span></div></div>
+          <div class="tip-item"><span class="tip-num">02</span><div><strong data-en="Trust your instincts." data-fr="Faites confiance à vos instincts.">Trust your instincts.</strong> <span data-en="If something feels wrong, it probably is. Remove yourself from uncomfortable situations." data-fr="Si quelque chose ne semble pas bien, c'est probablement le cas.">If something feels wrong, it probably is. Remove yourself from uncomfortable situations.</span></div></div>
+          <div class="tip-item"><span class="tip-num">03</span><div><strong data-en="Talk to a trusted adult." data-fr="Parlez à un adulte de confiance.">Talk to a trusted adult.</strong> <span data-en="A parent, teacher, school counsellor, or relative you trust. You don't have to face this alone." data-fr="Un parent, enseignant, ou proche en qui vous avez confiance.">A parent, teacher, school counsellor, or relative you trust. You don't have to face this alone.</span></div></div>
+          <div class="tip-item"><span class="tip-num">04</span><div><strong data-en="Online safety matters too." data-fr="La sécurité en ligne compte aussi.">Online safety matters too.</strong> <span data-en="Never share personal photos or information with strangers online. Report inappropriate messages." data-fr="Ne partagez jamais de photos ou d'informations personnelles avec des inconnus en ligne.">Never share personal photos or information with strangers online. Report inappropriate messages.</span></div></div>
+          <div class="tip-item"><span class="tip-num">05</span><div><strong data-en="Say 'No' clearly and loudly." data-fr="Dites 'Non' clairement.">Say 'No' clearly and loudly.</strong> <span data-en="You are allowed to refuse any request that makes you uncomfortable, from anyone." data-fr="Vous avez le droit de refuser toute demande qui vous met mal à l'aise.">You are allowed to refuse any request that makes you uncomfortable, from anyone.</span></div></div>
+        </div>
+      </div>
+      <div class="tab-content" id="tab-adults">
+        <div class="tip-list">
+          <div class="tip-item"><span class="tip-num">01</span><div><strong data-en="Understand what consent means." data-fr="Comprendre ce que signifie le consentement.">Understand what consent means.</strong> <span data-en="Consent must be freely given, informed, specific, and can be withdrawn at any time." data-fr="Le consentement doit être librement donné, éclairé, spécifique et peut être retiré à tout moment.">Consent must be freely given, informed, specific, and can be withdrawn at any time.</span></div></div>
+          <div class="tip-item"><span class="tip-num">02</span><div><strong data-en="Document and report." data-fr="Documenter et signaler.">Document and report.</strong> <span data-en="If you experience abuse, preserve evidence if safe to do so, and report to authorities or a trusted organization." data-fr="Si vous subissez des abus, conservez des preuves si possible et signalez-le.">If you experience abuse, preserve evidence if safe to do so, and report to authorities or a trusted organization.</span></div></div>
+          <div class="tip-item"><span class="tip-num">03</span><div><strong data-en="Seek professional support." data-fr="Rechercher un soutien professionnel.">Seek professional support.</strong> <span data-en="Therapists, counsellors, and support groups can help you process trauma and reclaim your wellbeing." data-fr="Les thérapeutes, conseillers et groupes de soutien peuvent vous aider.">Therapists, counsellors, and support groups can help you process trauma and reclaim your wellbeing.</span></div></div>
+          <div class="tip-item"><span class="tip-num">04</span><div><strong data-en="Create safe environments." data-fr="Créer des environnements sûrs.">Create safe environments.</strong> <span data-en="Avoid isolated situations with someone you distrust. Meet in public places when possible." data-fr="Évitez les situations isolées avec quelqu'un en qui vous n'avez pas confiance.">Avoid isolated situations with someone you distrust. Meet in public places when possible.</span></div></div>
+        </div>
+      </div>
+      <div class="tab-content" id="tab-community">
+        <div class="tip-list">
+          <div class="tip-item"><span class="tip-num">01</span><div><strong data-en="Believe survivors." data-fr="Croire les survivants.">Believe survivors.</strong> <span data-en="When someone discloses abuse, your first response should be to listen, believe, and not blame." data-fr="Lorsqu'une personne divulgue un abus, écoutez, croyez et ne blâmez pas.">When someone discloses abuse, your first response should be to listen, believe, and not blame.</span></div></div>
+          <div class="tip-item"><span class="tip-num">02</span><div><strong data-en="Educate children early." data-fr="Éduquer les enfants tôt.">Educate children early.</strong> <span data-en="Age-appropriate conversations about body safety, good vs. bad touch, and consent build lifelong protection." data-fr="Des conversations adaptées sur la sécurité corporelle et le consentement protègent les enfants.">Age-appropriate conversations about body safety, good vs. bad touch, and consent build lifelong protection.</span></div></div>
+          <div class="tip-item"><span class="tip-num">03</span><div><strong data-en="Challenge harmful norms." data-fr="Remettre en question les normes nuisibles.">Challenge harmful norms.</strong> <span data-en="Speak up against victim-blaming language, harmful jokes, and attitudes that normalize sexual violence." data-fr="Dénoncez le langage qui blâme les victimes et normalise la violence sexuelle.">Speak up against victim-blaming language, harmful jokes, and attitudes that normalize sexual violence.</span></div></div>
+          <div class="tip-item"><span class="tip-num">04</span><div><strong data-en="Support local organizations." data-fr="Soutenir les organisations locales.">Support local organizations.</strong> <span data-en="Volunteer, donate, or amplify the work of NGOs and groups protecting vulnerable people in your community." data-fr="Faites du bénévolat ou soutenez les ONG qui protègent les personnes vulnérables.">Volunteer, donate, or amplify the work of NGOs and groups protecting vulnerable people in your community.</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARENTAL GUIDANCE SECTION -->
+  <section class="parental-section" id="parents">
+    <div class="container">
+      <div class="parental-inner">
+        <div class="parental-icon-wrap">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="200">
+            <circle cx="100" cy="100" r="95" fill="#f0f7f4"/>
+            <!-- Parent figure -->
+            <circle cx="85" cy="70" r="22" fill="#a8c5e8"/>
+            <rect x="65" y="94" width="40" height="55" rx="20" fill="#a8c5e8"/>
+            <!-- Child figure -->
+            <circle cx="125" cy="82" r="15" fill="#f4c6a8"/>
+            <rect x="110" y="99" width="30" height="45" rx="15" fill="#f4c6a8"/>
+            <!-- Protective arm -->
+            <path d="M105 100 Q115 90 120 100" stroke="#a8c5e8" stroke-width="5" stroke-linecap="round" fill="none"/>
+            <!-- Heart -->
+            <text x="85" y="45" font-size="20" fill="#e8a4a4">♥</text>
+          </svg>
+        </div>
+        <div class="parental-content">
+          <div class="section-label" data-en="For Parents & Guardians" data-fr="Pour les parents et tuteurs">For Parents & Guardians</div>
+          <h2 data-en="Protecting Your Children" data-fr="Protéger vos enfants">Protecting Your Children</h2>
+          <div class="parental-cards">
+            <div class="pc-item">
+              <span class="pc-icon">💬</span>
+              <div>
+                <h4 data-en="Have Age-Appropriate Conversations" data-fr="Avoir des conversations adaptées à l'âge">Have Age-Appropriate Conversations</h4>
+                <p data-en="Teach children the names of body parts, the difference between 'safe' and 'unsafe' touches, and that they should always tell you if something makes them uncomfortable." data-fr="Apprenez aux enfants les noms des parties du corps et la différence entre les touches 'sûres' et 'non sûres'.">Teach children the names of body parts, the difference between 'safe' and 'unsafe' touches, and that they should always tell you if something makes them uncomfortable.</p>
+              </div>
+            </div>
+            <div class="pc-item">
+              <span class="pc-icon">👁️</span>
+              <div>
+                <h4 data-en="Recognize Warning Signs" data-fr="Reconnaître les signes d'alerte">Recognize Warning Signs</h4>
+                <p data-en="Watch for sudden behavioral changes — withdrawal, fear of specific people or places, nightmares, age-inappropriate sexual knowledge, or unexplained physical symptoms." data-fr="Surveillez les changements de comportement soudains, le retrait, la peur de personnes ou de lieux spécifiques.">Watch for sudden behavioral changes — withdrawal, fear of specific people or places, nightmares, age-inappropriate sexual knowledge, or unexplained physical symptoms.</p>
+              </div>
+            </div>
+            <div class="pc-item">
+              <span class="pc-icon">🏡</span>
+              <div>
+                <h4 data-en="Create a Safe Environment" data-fr="Créer un environnement sûr">Create a Safe Environment</h4>
+                <p data-en="Make your home a space where children feel they can speak freely without judgment. Praise them for telling you difficult things. Never dismiss their feelings." data-fr="Faites de votre maison un espace où les enfants peuvent parler librement sans être jugés.">Make your home a space where children feel they can speak freely without judgment. Praise them for telling you difficult things. Never dismiss their feelings.</p>
+              </div>
+            </div>
+            <div class="pc-item">
+              <span class="pc-icon">🤝</span>
+              <div>
+                <h4 data-en="Know Who Has Access" data-fr="Savoir qui a accès">Know Who Has Access</h4>
+                <p data-en="Be aware of who spends time alone with your child — relatives, coaches, teachers, or neighbors. Abuse most often happens by someone known and trusted." data-fr="Soyez conscient de qui passe du temps seul avec votre enfant. Les abus sont souvent commis par quelqu'un de connu.">Be aware of who spends time alone with your child — relatives, coaches, teachers, or neighbors. Abuse most often happens by someone known and trusted.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOR SURVIVORS SECTION -->
+  <section class="survivors-section" id="survivors">
+    <div class="container">
+      <div class="survivors-inner">
+        <div class="section-label" data-en="A Message For You" data-fr="Un message pour vous">A Message For You</div>
+        <h2 data-en="To Every Survivor" data-fr="À chaque survivant(e)">To Every Survivor</h2>
+        <div class="survivor-message-card">
+          <div class="survivor-quote">"</div>
+          <p class="survivor-text" data-en="What happened to you was not your fault. You did not deserve it. You did not cause it. You are not broken — you are a person who has been through something very hard, and you deserve to heal, to be heard, and to be loved." data-fr="Ce qui vous est arrivé n'est pas de votre faute. Vous ne le méritez pas. Vous n'êtes pas brisé(e) — vous êtes une personne qui a traversé quelque chose de très difficile.">
+            What happened to you was not your fault. You did not deserve it. You did not cause it. You are not broken — you are a person who has been through something very hard, and you deserve to heal, to be heard, and to be loved.
+          </p>
+          <p class="survivor-sub" data-en="Healing is not linear. There is no 'right way' to survive. But you do not have to carry this alone." data-fr="La guérison n'est pas linéaire. Vous n'avez pas à porter cela seul(e).">Healing is not linear. There is no 'right way' to survive. But you do not have to carry this alone.</p>
+          <div class="survivor-actions">
+            <a href="help.html" class="btn btn-primary" data-en="Get Support Now" data-fr="Obtenir du soutien">Get Support Now</a>
+            <a href="support.html" class="btn btn-soft" data-en="Read Others' Stories" data-fr="Lire les témoignages">Read Others' Stories</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESOURCES STRIP -->
+  <section class="resources-section">
+    <div class="container">
+      <div class="section-label" data-en="Emergency Resources" data-fr="Ressources d'urgence">Emergency Resources</div>
+      <h2 data-en="Helplines & Support" data-fr="Lignes d'assistance et soutien">Helplines & Support</h2>
+      <div class="resources-grid">
+        <div class="resource-card">
+          <div class="rc-emoji">📞</div>
+          <h4 data-en="National Hotline (CM)" data-fr="Ligne nationale (CM)">National Hotline (CM)</h4>
+          <p class="rc-number">1515</p>
+          <p class="rc-hours" data-en="24/7 · Free · Confidential" data-fr="24h/24 · Gratuit · Confidentiel">24/7 · Free · Confidential</p>
+        </div>
+        <div class="resource-card">
+          <div class="rc-emoji">🏥</div>
+          <h4 data-en="FODER Cameroon" data-fr="FODER Cameroun">FODER Cameroon</h4>
+          <p class="rc-number">+237 222 234 567</p>
+          <p class="rc-hours" data-en="Mon–Fri · 8AM–6PM" data-fr="Lun–Ven · 8h–18h">Mon–Fri · 8AM–6PM</p>
+        </div>
+        <div class="resource-card">
+          <div class="rc-emoji">🌐</div>
+          <h4 data-en="Online Support (24/7)" data-fr="Soutien en ligne (24h/24)">Online Support (24/7)</h4>
+          <p class="rc-number" data-en="Use our Chat Below" data-fr="Utilisez notre chat">Use our Chat Below</p>
+          <a href="help.html" class="rc-link" data-en="Go to Help Page →" data-fr="Aller à la page d'aide →">Go to Help Page →</a>
+        </div>
+        <div class="resource-card">
+          <div class="rc-emoji">🚔</div>
+          <h4 data-en="Police Emergency" data-fr="Urgence Police">Police Emergency</h4>
+          <p class="rc-number">117</p>
+          <p class="rc-hours" data-en="Emergency · 24/7" data-fr="Urgence · 24h/24">Emergency · 24/7</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner container">
+      <div class="footer-brand">
+        <span class="brand-icon">🕊️</span>
+        <span class="brand-name">Safe Haven</span>
+        <p data-en="A confidential, supportive space for everyone affected by sexual violence." data-fr="Un espace confidentiel et solidaire pour tous ceux touchés par la violence sexuelle.">A confidential, supportive space for everyone affected by sexual violence.</p>
+      </div>
+      <div class="footer-links">
+        <h4 data-en="Pages" data-fr="Pages">Pages</h4>
+        <ul>
+          <li><a href="index.html" data-en="Home & Awareness" data-fr="Accueil & Sensibilisation">Home & Awareness</a></li>
+          <li><a href="help.html" data-en="Get Help" data-fr="Obtenir de l'aide">Get Help</a></li>
+          <li><a href="support.html" data-en="Community Support" data-fr="Soutien communautaire">Community Support</a></li>
+          <li><a href="admin.html" data-en="Partners" data-fr="Partenaires">Partners</a></li>
+        </ul>
+      </div>
+      <div class="footer-note">
+        <h4 data-en="Your Privacy" data-fr="Votre confidentialité">Your Privacy</h4>
+        <p data-en="This site does not collect personal data. All submissions are anonymous. You are safe here." data-fr="Ce site ne collecte pas de données personnelles. Toutes les soumissions sont anonymes.">This site does not collect personal data. All submissions are anonymous. You are safe here.</p>
+        <button class="btn-exit-footer" onclick="quickExit()" data-en="✕ Quick Exit" data-fr="✕ Sortie rapide">✕ Quick Exit</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-en="© 2026 Safe Haven Initiative · All content is for awareness and support purposes only." data-fr="© 2026 Initiative Safe Haven · Tout le contenu est à des fins de sensibilisation et de soutien uniquement.">© 2026 Safe Haven Initiative · All content is for awareness and support purposes only.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
